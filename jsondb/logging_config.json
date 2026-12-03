@@ -1,0 +1,163 @@
+{
+  "1419729237480575070": {
+    "guild_id": "1419729237480575070",
+    "log_channels": {
+      "message_events": 1485250610935889921
+    },
+    "log_enabled": {
+      "message_events": false,
+      "join_leave_events": false,
+      "member_moderation": false,
+      "voice_events": false,
+      "channel_events": false,
+      "role_events": false,
+      "emoji_events": true,
+      "reaction_events": true,
+      "system_events": true
+    },
+    "ignore_channels": [],
+    "ignore_roles": [],
+    "ignore_users": [],
+    "auto_delete_duration": 3600,
+    "last_updated": "2026-05-04T07:52:41.305608"
+  },
+  "1537405717538144339": {
+    "guild_id": "1537405717538144339",
+    "log_channels": {
+      "member_moderation": 1537405718318153771
+    },
+    "log_enabled": {
+      "message_events": true,
+      "join_leave_events": true,
+      "member_moderation": true,
+      "voice_events": true,
+      "channel_events": true,
+      "role_events": true,
+      "emoji_events": true,
+      "reaction_events": true,
+      "system_events": true
+    },
+    "ignore_channels": [],
+    "ignore_roles": [],
+    "ignore_users": [],
+    "auto_delete_duration": null,
+    "last_updated": "2026-08-13T10:31:59.588234"
+  },
+  "1519437882056638665": {
+    "guild_id": "1519437882056638665",
+    "log_channels": {
+      "message_events": 1539360693751390329,
+      "join_leave_events": 1539360799502377020,
+      "member_moderation": 1539360980470071396,
+      "channel_events": 1539361116218458112,
+      "role_events": 1539361205368660119,
+      "emoji_events": 1539361294363267204,
+      "reaction_events": 1539361396448301126,
+      "system_events": 1539361488970579968,
+      "voice_events": 1539365767408263308
+    },
+    "log_enabled": {
+      "message_events": true,
+      "join_leave_events": true,
+      "member_moderation": true,
+      "voice_events": true,
+      "channel_events": true,
+      "role_events": true,
+      "emoji_events": true,
+      "reaction_events": true,
+      "system_events": true
+    },
+    "ignore_channels": [],
+    "ignore_roles": [],
+    "ignore_users": [],
+    "auto_delete_duration": null,
+    "last_updated": "2026-08-18T20:28:23.948812"
+  },
+  "1538122621995057182": {
+    "guild_id": "1538122621995057182",
+    "log_channels": {
+      "message_events": 1538122632053129293,
+      "join_leave_events": 1538122632053129291,
+      "member_moderation": 1538122631654539282,
+      "voice_events": 1538122631654539283,
+      "channel_events": 1538122632053129289,
+      "role_events": 1538122631654539282,
+      "system_events": 1538122632053129292
+    },
+    "log_enabled": {
+      "message_events": true,
+      "join_leave_events": true,
+      "member_moderation": true,
+      "voice_events": true,
+      "channel_events": true,
+      "role_events": true,
+      "emoji_events": true,
+      "reaction_events": true,
+      "system_events": true
+    },
+    "ignore_channels": [],
+    "ignore_roles": [],
+    "ignore_users": [],
+    "auto_delete_duration": null,
+    "last_updated": "2026-08-15T09:58:30.395184"
+  },
+  "1264961025011355759": {
+    "guild_id": "1264961025011355759",
+    "log_channels": {
+      "message_events": 1543571296254689370,
+      "join_leave_events": 1543571399439028345,
+      "member_moderation": 1543571517651034123,
+      "voice_events": 1543571597250666566,
+      "channel_events": 1543571699176312902,
+      "role_events": 1543571762044870706,
+      "emoji_events": 1543571823369916426,
+      "reaction_events": 1543571873441386526,
+      "system_events": 1543571930341449728
+    },
+    "log_enabled": {
+      "message_events": true,
+      "join_leave_events": true,
+      "member_moderation": true,
+      "voice_events": true,
+      "channel_events": true,
+      "role_events": true,
+      "emoji_events": true,
+      "reaction_events": true,
+      "system_events": true
+    },
+    "ignore_channels": [],
+    "ignore_roles": [],
+    "ignore_users": [],
+    "auto_delete_duration": null,
+    "last_updated": "2026-08-30T10:49:40.457084"
+  },
+  "1534409552987029514": {
+    "guild_id": "1534409552987029514",
+    "log_channels": {
+      "message_events": 1560353839297601606,
+      "join_leave_events": 1560353913759207424,
+      "member_moderation": 1560354300016861204,
+      "voice_events": 1560355330511081542,
+      "channel_events": 1560354103127838731,
+      "role_events": 1560354162535833620,
+      "reaction_events": 1560354223474868324,
+      "system_events": 1560354469160427571
+    },
+    "log_enabled": {
+      "message_events": true,
+      "join_leave_events": true,
+      "member_moderation": true,
+      "voice_events": true,
+      "channel_events": true,
+      "role_events": true,
+      "emoji_events": true,
+      "reaction_events": true,
+      "system_events": true
+    },
+    "ignore_channels": [],
+    "ignore_roles": [],
+    "ignore_users": [],
+    "auto_delete_duration": null,
+    "last_updated": "2026-10-15T18:16:46.685297"
+  }
+}

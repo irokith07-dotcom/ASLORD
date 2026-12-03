@@ -1,0 +1,22 @@
+{
+    "1419729237480575070": {
+        "enabled": false,
+        "channel": 1421538951323193467,
+        "count": 4,
+        "reset_on_fail": false
+    },
+    "1519437882056638665": {
+        "enabled": true,
+        "channel": 1524429865187807272,
+        "count": 1719,
+        "reset_on_fail": false,
+        "start": 1563,
+        "last_user": 983756272102944798
+    },
+    "1540062367646224397": {
+        "enabled": true,
+        "channel": 1540062368929816715,
+        "count": 0,
+        "reset_on_fail": true
+    }
+}
